@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consulta de sessões</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="api-treino.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Consulta de sessões</h1>
+    <p>Veja o horário e os lugares disponíveis antes de chamar seus amigos.</p>
+
+    <form id="form-cinema">
+      <label class="campo" for="sessao">Sessão para consultar</label>
+      <div class="linha">
+        <select id="sessao" name="sessao">
+          <option value="200">Sábado, 19h30</option>
+          <option value="404">Sábado, 21h30 (sessão removida)</option>
+          <option value="offline">Simular conexão instável</option>
+          <option value="500">Simular serviço indisponível</option>
+        </select>
+        <button type="submit">Consultar sessão</button>
+      </div>
+    </form>
+
+    <p class="mensagem" id="mensagem-cinema" role="status">Escolha uma opção para consultar.</p>
+
+    <article class="resultado" id="resultado-cinema" hidden>
+      <h2 id="filme"></h2>
+      <p>Horário <strong id="horario"></strong></p>
+      <p>Lugares disponíveis <strong id="lugares"></strong></p>
+    </article>
+
+    <details>
+      <summary>Instruções da prática guiada</summary>
+      <p><strong>Ponto de partida:</strong> abra esta pasta no VS Code e faça uma consulta para o horário das 19h30. A API já está pronta em <code>api-treino.js</code>. Em conjunto, vamos completar <code>buscarSessao</code> no arquivo <code>script.js</code>, uma etapa de cada vez.</p>
+      <ol>
+        <li>Observe onde o título e a quantidade de lugares aparecem na tela.</li>
+        <li>Antes da consulta, mostre “Consultando sessão…”.</li>
+        <li>Selecione a sessão removida. A base mostra “Filme sem título”. Verifique <code>resposta.ok</code> antes de ler o JSON. Ao receber <code>404</code>, indique que a sessão não foi encontrada e use <code>return</code> para interromper a consulta.</li>
+        <li>Depois de preencher o resultado, mostre “Sessão encontrada.”.</li>
+        <li>Simule uma falha de conexão. No <code>catch</code>, explique que a consulta falhou e convide a pessoa a tentar de novo.</li>
+      </ol>
+      <p><strong>Se sobrar tempo</strong> Mostre uma mensagem própria para <code>500</code> e use <code>finally</code> para reativar o botão após cada tentativa.</p>
+    </details>
+  </main>
+</body>
+</html>

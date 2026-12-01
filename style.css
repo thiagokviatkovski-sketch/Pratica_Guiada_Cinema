@@ -1,0 +1,121 @@
+body {
+  margin: 32px 18px;
+  color: #242424;
+  background: #fff;
+  font: 17px/1.55 Arial, sans-serif;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 8px 0;
+}
+
+form {
+  margin-top: 20px;
+}
+
+.campo {
+  display: block;
+  font-weight: bold;
+}
+
+.linha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+input[type=text], select, button {
+  box-sizing: border-box;
+  min-height: 42px;
+  padding: 6px 10px;
+  border: 1px solid #767676;
+  border-radius: 3px;
+}
+
+input[type=text],
+select {
+  background: #fff;
+  color: #242424;
+  max-width: 100%;
+}
+
+button {
+  background: #254568;
+  color: #fff;
+  cursor: pointer;
+  border-color: #254568;
+}
+
+button:disabled {
+  background: #5d6268;
+  border-color: #5d6268;
+  cursor: wait;
+}
+
+:focus-visible {
+  outline: 2px solid #254568;
+  outline-offset: 3px;
+}
+
+.simulacao {
+  display: block;
+  margin-top: 10px;
+}
+
+.mensagem {
+  margin-top: 16px;
+}
+
+.resultado,
+details,
+.exemplo {
+  border-top: 1px solid #d1d1d1;
+  margin-top: 22px;
+  padding-top: 14px;
+}
+
+.resultado p {
+  margin: 3px 0;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+li {
+  margin: 5px 0;
+}
+
+code {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 430px) {
+  .linha > * {
+    width: 100%;
+  }
+}
